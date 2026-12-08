@@ -1,1 +1,102 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080c0a">
+  <title>NOVA PLAY | Virtual Gaming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#">NOVA<span>PLAY</span></a>
+    <div class="nav-coins">🪙 <span id="balance">1000</span></div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <nav id="menu" class="menu">
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#wallet">Wallet</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#profile">Profile</a>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="tag">✦ VIRTUAL GAMING WORLD</p>
+      <h1>PLAY BIG.<br><span>DREAM BIGGER.</span></h1>
+      <p>Enter the world of NOVA PLAY. Play games with virtual coins and enjoy.</p>
+      <a href="#games" class="main-btn">EXPLORE GAMES →</a>
+    </section>
+
+    <section id="games" class="section">
+      <h2>🎮 Featured Games</h2>
+      <div class="games-grid">
+        <article class="game-card">
+          <div class="game-icon">🚀</div>
+          <h3>Crash Demo</h3>
+          <p>Watch the virtual multiplier rise.</p>
+          <button onclick="playCrash()">Play Demo</button>
+          <p id="crash-result">Ready to play</p>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">🎲</div>
+          <h3>Dice Demo</h3>
+          <p>Roll a virtual dice.</p>
+          <button onclick="playDice()">Roll Dice</button>
+          <p id="dice-result">Ready to roll</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="wallet" class="section">
+      <h2>🪙 Virtual Wallet</h2>
+      <div class="wallet-card">
+        <p>YOUR DEMO BALANCE</p>
+        <h2>🪙 <span id="wallet-balance">1000</span></h2>
+        <small>Virtual coins only · No cash value</small>
+      </div>
+    </section>
+
+    <section id="leaderboard" class="section">
+      <h2>🏆 Leaderboard</h2>
+      <div class="game-card">
+        <p>🥇 NOVA Player — 2500 coins</p>
+        <p>🥈 Star Gamer — 1800 coins</p>
+        <p>🥉 Pro Player — 1200 coins</p>
+      </div>
+    </section>
+
+    <section id="profile" class="section">
+      <h2>👤 My Profile</h2>
+      <div class="game-card">
+        <p>Username: Guest Player</p>
+        <p>Account: Demo Mode</p>
+        <p>Balance: <span id="profile-balance">1000</span> coins</p>
+      </div>
+    </section>
+
+    <section id="admin" class="section">
+      <h2>⚙️ Admin Demo</h2>
+      <div class="game-card">
+        <p>Demo dashboard preview</p>
+        <p>Platform: NOVA PLAY</p>
+        <p>Mode: Virtual coins</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h3>NOVA PLAY</h3>
+    <p>Virtual gaming for entertainment only.</p>
+    <small>© 2026 NOVA PLAY</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
